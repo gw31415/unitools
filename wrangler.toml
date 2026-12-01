@@ -35,6 +35,6 @@ tag = "v1"
 new_classes = ["YDurableObjects"]
 
 [observability]
-enabled = true
+enabled = false
 
 #:schema ./node_modules/wrangler/config-schema.json
